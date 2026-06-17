@@ -1,0 +1,5 @@
+iso2,name,region,opportunityScore,installedBessMw,pipelineBessMw,avgGridCongestion,marketMechanisms,bbox,centroid_lat,centroid_lng
+DE,Germany,Western Europe,54.26,1800.0,12000.0,high,FCR;aFRR;mFRR;wholesale_arbitrage,5.87;47.27;15.04;55.06,51.1657,10.4515
+NL,Netherlands,Western Europe,54.35,330.0,6000.0,high,FCR;aFRR;wholesale_arbitrage,3.36;50.75;7.23;53.55,52.1326,5.2913
+BE,Belgium,Western Europe,56.87,900.0,3000.0,medium,FCR;aFRR;capacity_market;wholesale_arbitrage,2.51;49.5;6.41;51.5,50.5039,4.4699
+AT,Austria,Western Europe,55.67,200.0,1500.0,medium,FCR;aFRR;wholesale_arbitrage,9.53;46.37;17.16;49.02,47.5162,14.5501

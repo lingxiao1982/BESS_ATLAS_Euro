@@ -1,0 +1,203 @@
+{
+  "format": "mock-parquet",
+  "note": "Schema-stable mock artifact for frontend/backend integration. Replace with Apache Parquet writer when a parquet dependency is added.",
+  "rowCount": 4,
+  "rows": [
+    {
+      "id": "DE-BB-001",
+      "name": "Brandenburg Grid Edge",
+      "countryIso2": "DE",
+      "region": "Brandenburg",
+      "centroid": {
+        "lat": 52.412,
+        "lng": 13.92
+      },
+      "areaHa": 18,
+      "landUse": "brownfield",
+      "scores": {
+        "grid": 73.65,
+        "land": 94.5,
+        "regulatory": 62.6,
+        "market": 45.96,
+        "community": 74,
+        "environmental": 96,
+        "overall": 71.95
+      },
+      "nearestSubstationKm": 1.8,
+      "substationVoltageKv": 380,
+      "gridOperator": "50Hertz",
+      "status": "screening",
+      "estimatedPowerMw": 72,
+      "estimatedEnergyMwh": 288,
+      "revenue2h": {
+        "durationHours": 2,
+        "energyMwh": 144,
+        "annualArbitrageRevenueEur": 4509648,
+        "annualGrossMarginEur": 3285648,
+        "annualOpexEur": 1224000,
+        "totalCapexEur": 44640000,
+        "npvEur": -19575881,
+        "paybackYears": null,
+        "lcoeEurMwh": 138.16
+      },
+      "revenue4h": {
+        "durationHours": 4,
+        "energyMwh": 288,
+        "annualArbitrageRevenueEur": 9019296,
+        "annualGrossMarginEur": 7795296,
+        "annualOpexEur": 1224000,
+        "totalCapexEur": 44640000,
+        "npvEur": 15965039,
+        "paybackYears": 6,
+        "lcoeEurMwh": 69.08
+      }
+    },
+    {
+      "id": "NL-GE-001",
+      "name": "Gelderland Flex Hub",
+      "countryIso2": "NL",
+      "region": "Gelderland",
+      "centroid": {
+        "lat": 51.984,
+        "lng": 5.912
+      },
+      "areaHa": 12,
+      "landUse": "industrial",
+      "scores": {
+        "grid": 39.84,
+        "land": 76.4,
+        "regulatory": 51.2,
+        "market": 53.61,
+        "community": 66,
+        "environmental": 74,
+        "overall": 57.46
+      },
+      "nearestSubstationKm": 2.4,
+      "substationVoltageKv": 150,
+      "gridOperator": "TenneT NL",
+      "status": "rejected",
+      "estimatedPowerMw": 48,
+      "estimatedEnergyMwh": 192,
+      "revenue2h": {
+        "durationHours": 2,
+        "energyMwh": 96,
+        "annualArbitrageRevenueEur": 3270998,
+        "annualGrossMarginEur": 2454998,
+        "annualOpexEur": 816000,
+        "totalCapexEur": 29760000,
+        "npvEur": -10965520,
+        "paybackYears": 14,
+        "lcoeEurMwh": 138.16
+      },
+      "revenue4h": {
+        "durationHours": 4,
+        "energyMwh": 192,
+        "annualArbitrageRevenueEur": 6541996,
+        "annualGrossMarginEur": 5725996,
+        "annualOpexEur": 816000,
+        "totalCapexEur": 29760000,
+        "npvEur": 14813494,
+        "paybackYears": 6,
+        "lcoeEurMwh": 69.08
+      }
+    },
+    {
+      "id": "BE-FL-001",
+      "name": "Flanders Brownfield",
+      "countryIso2": "BE",
+      "region": "Flanders",
+      "centroid": {
+        "lat": 51.092,
+        "lng": 4.35
+      },
+      "areaHa": 9,
+      "landUse": "brownfield",
+      "scores": {
+        "grid": 60.13,
+        "land": 83.85,
+        "regulatory": 42,
+        "market": 68.25,
+        "community": 69,
+        "environmental": 96,
+        "overall": 69.07
+      },
+      "nearestSubstationKm": 1.1,
+      "substationVoltageKv": 220,
+      "gridOperator": "Elia",
+      "status": "candidate",
+      "estimatedPowerMw": 36,
+      "estimatedEnergyMwh": 144,
+      "revenue2h": {
+        "durationHours": 2,
+        "energyMwh": 72,
+        "annualArbitrageRevenueEur": 2651673,
+        "annualGrossMarginEur": 2039673,
+        "annualOpexEur": 612000,
+        "totalCapexEur": 22320000,
+        "npvEur": -6660340,
+        "paybackYears": 13,
+        "lcoeEurMwh": 138.16
+      },
+      "revenue4h": {
+        "durationHours": 4,
+        "energyMwh": 144,
+        "annualArbitrageRevenueEur": 5303346,
+        "annualGrossMarginEur": 4691346,
+        "annualOpexEur": 612000,
+        "totalCapexEur": 22320000,
+        "npvEur": 14237722,
+        "paybackYears": 5,
+        "lcoeEurMwh": 69.08
+      }
+    },
+    {
+      "id": "AT-NO-001",
+      "name": "Lower Austria Storage Site",
+      "countryIso2": "AT",
+      "region": "Lower Austria",
+      "centroid": {
+        "lat": 48.174,
+        "lng": 15.62
+      },
+      "areaHa": 16,
+      "landUse": "mixed",
+      "scores": {
+        "grid": 55.48,
+        "land": 76.8,
+        "regulatory": 64.8,
+        "market": 71.89,
+        "community": 69,
+        "environmental": 96,
+        "overall": 70.89
+      },
+      "nearestSubstationKm": 3.8,
+      "substationVoltageKv": 220,
+      "gridOperator": "APG",
+      "status": "screening",
+      "estimatedPowerMw": 64,
+      "estimatedEnergyMwh": 256,
+      "revenue2h": {
+        "durationHours": 2,
+        "energyMwh": 128,
+        "annualArbitrageRevenueEur": 5066840,
+        "annualGrossMarginEur": 3978840,
+        "annualOpexEur": 1088000,
+        "totalCapexEur": 39680000,
+        "npvEur": -9060514,
+        "paybackYears": 11,
+        "lcoeEurMwh": 138.16
+      },
+      "revenue4h": {
+        "durationHours": 4,
+        "energyMwh": 256,
+        "annualArbitrageRevenueEur": 10133680,
+        "annualGrossMarginEur": 9045680,
+        "annualOpexEur": 1088000,
+        "totalCapexEur": 39680000,
+        "npvEur": 30871685,
+        "paybackYears": 5,
+        "lcoeEurMwh": 69.08
+      }
+    }
+  ]
+}

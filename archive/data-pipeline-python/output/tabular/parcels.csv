@@ -1,0 +1,49 @@
+id,name,countryIso2,region,areaHa,landUse,nearestSubstationKm,substationVoltageKv,gridOperator,status,estimatedPowerMw,estimatedEnergyMwh,score_grid,score_land,score_regulatory,score_market,score_environmental,score_overall,centroid_lat,centroid_lng
+DE-P001,Bayern BESS Site 1,DE,Bayern,9.97,brownfield,4.16,380,Amprion,screening,79.8,319.2,69.96,82.5,67.07,52.11,55.0,65.19,50.14436,11.98651
+DE-P002,Nordrhein-Westfalen BESS Site 2,DE,Nordrhein-Westfalen,9.05,brownfield,16.63,150,50Hertz,candidate,72.4,289.6,28.45,82.5,67.07,50.2,47.0,53.54,54.09872,14.16869
+DE-P003,Brandenburg BESS Site 3,DE,Brandenburg,10.39,industrial,16.88,110,Amprion,candidate,83.1,166.2,26.93,86.5,67.67,52.9,47.0,54.63,53.77773,5.95798
+DE-P004,Niedersachsen BESS Site 4,DE,Niedersachsen,2.47,agricultural,4.45,150,TenneT DE,candidate,19.8,39.6,55.88,45.53,62.87,52.26,35.0,52.77,49.53771,8.97746
+DE-P005,Sachsen BESS Site 5,DE,Sachsen,11.0,industrial,14.22,220,TransnetBW,candidate,40.5,81.0,30.72,86.5,67.67,52.78,0.0,50.85,49.09581,6.48143
+DE-P006,Bayern BESS Site 6,DE,Bayern,5.33,agricultural,5.2,50,TenneT DE,candidate,42.6,85.2,47.18,64.5,62.87,50.27,47.0,54.14,48.2275,14.2871
+DE-P007,Nordrhein-Westfalen BESS Site 7,DE,Nordrhein-Westfalen,8.28,agricultural,17.11,150,Amprion,candidate,66.2,264.8,37.37,64.5,62.87,48.41,35.0,50.02,53.24354,12.75394
+DE-P008,Brandenburg BESS Site 8,DE,Brandenburg,6.86,mixed,8.17,380,TransnetBW,candidate,54.9,109.8,53.89,72.5,65.27,47.37,55.0,57.89,47.88979,14.83685
+DE-P009,Niedersachsen BESS Site 9,DE,Niedersachsen,9.15,mixed,15.96,150,Amprion,candidate,73.2,146.4,33.51,72.5,65.27,52.35,47.0,53.24,52.82937,11.45515
+DE-P010,Sachsen BESS Site 10,DE,Sachsen,2.88,industrial,9.3,380,Amprion,candidate,23.0,92.0,55.33,70.6,67.67,49.4,7.0,54.47,53.34145,9.0408
+DE-P011,Bayern BESS Site 11,DE,Bayern,2.2,agricultural,10.11,150,TransnetBW,candidate,17.6,35.2,47.01,43.5,62.87,53.14,15.0,48.46,49.05648,7.41422
+DE-P012,Nordrhein-Westfalen BESS Site 12,DE,Nordrhein-Westfalen,6.12,industrial,11.81,220,Amprion,candidate,30.2,60.4,33.91,86.5,67.67,47.94,55.0,55.94,48.40555,13.47472
+NL-P001,Noord-Holland BESS Site 1,NL,Noord-Holland,11.53,brownfield,2.38,380,Stedin,candidate,50.2,200.8,62.1,78.0,69.84,47.91,25.0,59.31,53.44972,6.8215
+NL-P002,Zuid-Holland BESS Site 2,NL,Zuid-Holland,11.11,brownfield,3.73,150,Enexis,candidate,88.9,355.6,57.52,78.0,69.84,48.21,5.0,56.24,53.06452,4.925
+NL-P003,Groningen BESS Site 3,NL,Groningen,7.63,agricultural,5.63,50,Stedin,candidate,61.0,244.0,37.79,60.0,65.64,48.78,0.0,46.85,52.87641,5.53097
+NL-P004,Noord-Brabant BESS Site 4,NL,Noord-Brabant,2.24,mixed,17.12,150,Stedin,rejected,17.9,71.6,20.09,47.3,68.04,47.85,37.0,44.79,52.06186,6.64847
+NL-P005,Flevoland BESS Site 5,NL,Flevoland,4.92,industrial,1.34,150,Enexis,candidate,39.4,157.6,51.16,81.4,70.44,47.83,45.0,59.27,52.28215,6.90861
+NL-P006,Noord-Holland BESS Site 6,NL,Noord-Holland,6.28,mixed,3.19,50,Enexis,candidate,50.2,100.4,51.84,68.0,68.04,51.88,5.0,53.64,51.09247,4.95445
+NL-P007,Zuid-Holland BESS Site 7,NL,Zuid-Holland,10.6,brownfield,2.59,110,Stedin,candidate,84.8,339.2,55.96,78.0,69.84,50.02,25.0,58.3,53.51585,7.01108
+NL-P008,Groningen BESS Site 8,NL,Groningen,2.28,agricultural,15.12,220,Enexis,candidate,18.2,72.8,39.12,39.6,65.64,50.79,45.0,49.13,52.23196,5.00773
+NL-P009,Noord-Brabant BESS Site 9,NL,Noord-Brabant,6.68,brownfield,16.15,110,TenneT NL,candidate,53.4,213.6,36.62,78.0,69.84,48.74,37.0,54.35,52.04681,4.92411
+NL-P010,Flevoland BESS Site 10,NL,Flevoland,8.23,agricultural,4.38,380,Liander,candidate,65.8,263.2,62.41,60.0,65.64,48.07,0.0,52.83,53.42219,4.99784
+NL-P011,Noord-Holland BESS Site 11,NL,Noord-Holland,11.93,brownfield,6.16,220,TenneT NL,candidate,73.8,295.2,48.15,78.0,69.84,51.64,25.0,56.76,53.38469,6.43065
+NL-P012,Zuid-Holland BESS Site 12,NL,Zuid-Holland,9.68,mixed,5.18,380,Stedin,candidate,77.4,309.6,64.62,68.0,68.04,51.58,45.0,60.76,50.98004,5.04388
+BE-P001,Antwerpen BESS Site 1,BE,Antwerpen,7.22,agricultural,2.78,110,Fluvius,candidate,57.8,115.6,57.35,61.5,68.58,49.48,30.0,55.49,50.57119,5.37511
+BE-P002,Oost-Vlaanderen BESS Site 2,BE,Oost-Vlaanderen,5.72,industrial,8.8,220,Fluvius,candidate,45.8,183.2,54.03,83.5,73.38,46.84,10.0,56.9,51.23686,4.90177
+BE-P003,Hainaut BESS Site 3,BE,Hainaut,2.01,mixed,1.5,150,Fluvius,candidate,16.1,32.2,57.45,47.07,70.98,51.8,30.0,54.73,50.67761,5.0409
+BE-P004,Liège BESS Site 4,BE,Liège,9.54,industrial,7.79,50,ORES,candidate,71.5,143.0,43.52,83.5,73.38,48.39,50.0,58.66,51.26267,3.1389
+BE-P005,Limburg BESS Site 5,BE,Limburg,6.61,industrial,11.86,50,Elia,candidate,24.8,99.2,31.73,83.5,73.38,50.71,0.0,51.29,49.76748,3.0769
+BE-P006,Antwerpen BESS Site 6,BE,Antwerpen,11.74,agricultural,7.83,380,ORES,screening,93.9,187.8,70.28,61.5,68.58,52.23,50.0,61.41,50.00171,6.38358
+BE-P007,Oost-Vlaanderen BESS Site 7,BE,Oost-Vlaanderen,8.77,mixed,6.02,380,Elia,candidate,70.2,280.8,77.91,69.5,70.98,51.56,50.0,65.15,50.67171,3.82868
+BE-P008,Hainaut BESS Site 8,BE,Hainaut,2.02,industrial,11.72,50,Fluvius,candidate,16.2,32.4,48.53,61.15,73.38,48.4,42.0,55.76,50.65527,2.91118
+BE-P009,Liège BESS Site 9,BE,Liège,10.7,agricultural,1.64,380,Elia,candidate,27.8,111.2,69.91,61.5,68.58,51.36,22.0,58.3,51.48289,2.69802
+BE-P010,Limburg BESS Site 10,BE,Limburg,8.25,mixed,17.56,150,Fluvius,candidate,66.0,132.0,34.71,69.5,70.98,48.71,0.0,48.63,51.31984,2.9395
+BE-P011,Antwerpen BESS Site 11,BE,Antwerpen,7.48,industrial,16.59,380,Fluvius,candidate,50.9,101.8,46.06,83.5,73.38,50.08,50.0,59.71,50.45172,4.80328
+BE-P012,Oost-Vlaanderen BESS Site 12,BE,Oost-Vlaanderen,11.59,mixed,2.51,220,ORES,candidate,90.4,361.6,64.95,69.5,70.98,48.98,2.0,56.46,50.28081,5.90468
+AT-P001,Niederösterreich BESS Site 1,AT,Niederösterreich,4.35,industrial,14.76,220,APG,candidate,34.8,139.2,48.3,80.12,77.37,41.49,40.0,57.69,48.47538,14.62001
+AT-P002,Steiermark BESS Site 2,AT,Steiermark,9.96,agricultural,6.65,380,Netz Niederösterreich,candidate,79.7,159.4,75.66,63.0,72.57,41.46,0.0,56.35,49.01288,14.82112
+AT-P003,Oberösterreich BESS Site 3,AT,Oberösterreich,7.86,mixed,10.02,50,APG,candidate,19.2,76.8,34.38,71.0,74.97,42.15,20.0,50.21,48.16881,10.33199
+AT-P004,Burgenland BESS Site 4,AT,Burgenland,5.95,industrial,14.06,50,Netz Niederösterreich,candidate,23.0,46.0,27.7,85.0,77.37,39.47,0.0,48.77,47.37007,14.55397
+AT-P005,Kärnten BESS Site 5,AT,Kärnten,10.5,brownfield,0.87,50,Energienetze Steiermark,candidate,73.6,294.4,55.84,81.0,76.77,37.98,32.0,57.83,47.86686,11.62767
+AT-P006,Niederösterreich BESS Site 6,AT,Niederösterreich,3.83,industrial,10.62,220,Energienetze Steiermark,candidate,30.6,122.4,47.05,76.22,77.37,38.88,40.0,56.14,48.41892,9.64602
+AT-P007,Steiermark BESS Site 7,AT,Steiermark,8.43,industrial,14.86,220,Energienetze Steiermark,candidate,67.4,134.8,54.3,85.0,77.37,38.25,40.0,59.11,48.94682,10.01881
+AT-P008,Oberösterreich BESS Site 8,AT,Oberösterreich,2.93,agricultural,0.56,50,APG,candidate,23.4,93.6,65.0,47.48,72.57,42.93,40.0,55.73,47.204,14.28503
+AT-P009,Burgenland BESS Site 9,AT,Burgenland,8.45,mixed,14.59,150,Energienetze Steiermark,candidate,67.6,135.2,38.76,71.0,74.97,42.54,40.0,53.4,48.74169,10.10267
+AT-P010,Kärnten BESS Site 10,AT,Kärnten,11.0,industrial,8.43,50,Netz Niederösterreich,candidate,88.0,176.0,55.25,85.0,77.37,39.15,40.0,59.57,47.65842,10.75353
+AT-P011,Niederösterreich BESS Site 11,AT,Niederösterreich,7.52,mixed,1.99,110,Netz Niederösterreich,candidate,60.2,120.4,66.98,71.0,74.97,37.75,0.0,55.26,46.46066,11.15431
+AT-P012,Steiermark BESS Site 12,AT,Steiermark,8.4,industrial,6.99,110,APG,candidate,67.2,268.8,48.79,85.0,77.37,42.62,32.0,58.03,47.4535,13.53653

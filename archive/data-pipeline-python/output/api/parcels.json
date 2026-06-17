@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "DE-P001",
+    "name": "Bayern BESS Site 1",
+    "countryIso2": "DE",
+    "region": "Bayern",
+    "centroid": {
+      "lat": 50.14436,
+      "lng": 11.98651
+    },
+    "areaHa": 9.97,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 69.96,
+      "land": 82.5,
+      "regulatory": 67.07,
+      "market": 52.11,
+      "environmental": 55.0,
+      "overall": 65.19
+    },
+    "nearestSubstationKm": 4.16,
+    "substationVoltageKv": 380,
+    "gridOperator": "Amprion",
+    "status": "screening",
+    "estimatedPowerMw": 79.8,
+    "estimatedEnergyMwh": 319.2
+  },
+  {
+    "id": "DE-P002",
+    "name": "Nordrhein-Westfalen BESS Site 2",
+    "countryIso2": "DE",
+    "region": "Nordrhein-Westfalen",
+    "centroid": {
+      "lat": 54.09872,
+      "lng": 14.16869
+    },
+    "areaHa": 9.05,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 28.45,
+      "land": 82.5,
+      "regulatory": 67.07,
+      "market": 50.2,
+      "environmental": 47.0,
+      "overall": 53.54
+    },
+    "nearestSubstationKm": 16.63,
+    "substationVoltageKv": 150,
+    "gridOperator": "50Hertz",
+    "status": "candidate",
+    "estimatedPowerMw": 72.4,
+    "estimatedEnergyMwh": 289.6
+  },
+  {
+    "id": "DE-P003",
+    "name": "Brandenburg BESS Site 3",
+    "countryIso2": "DE",
+    "region": "Brandenburg",
+    "centroid": {
+      "lat": 53.77773,
+      "lng": 5.95798
+    },
+    "areaHa": 10.39,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 26.93,
+      "land": 86.5,
+      "regulatory": 67.67,
+      "market": 52.9,
+      "environmental": 47.0,
+      "overall": 54.63
+    },
+    "nearestSubstationKm": 16.88,
+    "substationVoltageKv": 110,
+    "gridOperator": "Amprion",
+    "status": "candidate",
+    "estimatedPowerMw": 83.1,
+    "estimatedEnergyMwh": 166.2
+  },
+  {
+    "id": "DE-P004",
+    "name": "Niedersachsen BESS Site 4",
+    "countryIso2": "DE",
+    "region": "Niedersachsen",
+    "centroid": {
+      "lat": 49.53771,
+      "lng": 8.97746
+    },
+    "areaHa": 2.47,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 55.88,
+      "land": 45.53,
+      "regulatory": 62.87,
+      "market": 52.26,
+      "environmental": 35.0,
+      "overall": 52.77
+    },
+    "nearestSubstationKm": 4.45,
+    "substationVoltageKv": 150,
+    "gridOperator": "TenneT DE",
+    "status": "candidate",
+    "estimatedPowerMw": 19.8,
+    "estimatedEnergyMwh": 39.6
+  },
+  {
+    "id": "DE-P005",
+    "name": "Sachsen BESS Site 5",
+    "countryIso2": "DE",
+    "region": "Sachsen",
+    "centroid": {
+      "lat": 49.09581,
+      "lng": 6.48143
+    },
+    "areaHa": 11.0,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 30.72,
+      "land": 86.5,
+      "regulatory": 67.67,
+      "market": 52.78,
+      "environmental": 0.0,
+      "overall": 50.85
+    },
+    "nearestSubstationKm": 14.22,
+    "substationVoltageKv": 220,
+    "gridOperator": "TransnetBW",
+    "status": "candidate",
+    "estimatedPowerMw": 40.5,
+    "estimatedEnergyMwh": 81.0
+  },
+  {
+    "id": "DE-P006",
+    "name": "Bayern BESS Site 6",
+    "countryIso2": "DE",
+    "region": "Bayern",
+    "centroid": {
+      "lat": 48.2275,
+      "lng": 14.2871
+    },
+    "areaHa": 5.33,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 47.18,
+      "land": 64.5,
+      "regulatory": 62.87,
+      "market": 50.27,
+      "environmental": 47.0,
+      "overall": 54.14
+    },
+    "nearestSubstationKm": 5.2,
+    "substationVoltageKv": 50,
+    "gridOperator": "TenneT DE",
+    "status": "candidate",
+    "estimatedPowerMw": 42.6,
+    "estimatedEnergyMwh": 85.2
+  },
+  {
+    "id": "DE-P007",
+    "name": "Nordrhein-Westfalen BESS Site 7",
+    "countryIso2": "DE",
+    "region": "Nordrhein-Westfalen",
+    "centroid": {
+      "lat": 53.24354,
+      "lng": 12.75394
+    },
+    "areaHa": 8.28,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 37.37,
+      "land": 64.5,
+      "regulatory": 62.87,
+      "market": 48.41,
+      "environmental": 35.0,
+      "overall": 50.02
+    },
+    "nearestSubstationKm": 17.11,
+    "substationVoltageKv": 150,
+    "gridOperator": "Amprion",
+    "status": "candidate",
+    "estimatedPowerMw": 66.2,
+    "estimatedEnergyMwh": 264.8
+  },
+  {
+    "id": "DE-P008",
+    "name": "Brandenburg BESS Site 8",
+    "countryIso2": "DE",
+    "region": "Brandenburg",
+    "centroid": {
+      "lat": 47.88979,
+      "lng": 14.83685
+    },
+    "areaHa": 6.86,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 53.89,
+      "land": 72.5,
+      "regulatory": 65.27,
+      "market": 47.37,
+      "environmental": 55.0,
+      "overall": 57.89
+    },
+    "nearestSubstationKm": 8.17,
+    "substationVoltageKv": 380,
+    "gridOperator": "TransnetBW",
+    "status": "candidate",
+    "estimatedPowerMw": 54.9,
+    "estimatedEnergyMwh": 109.8
+  },
+  {
+    "id": "DE-P009",
+    "name": "Niedersachsen BESS Site 9",
+    "countryIso2": "DE",
+    "region": "Niedersachsen",
+    "centroid": {
+      "lat": 52.82937,
+      "lng": 11.45515
+    },
+    "areaHa": 9.15,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 33.51,
+      "land": 72.5,
+      "regulatory": 65.27,
+      "market": 52.35,
+      "environmental": 47.0,
+      "overall": 53.24
+    },
+    "nearestSubstationKm": 15.96,
+    "substationVoltageKv": 150,
+    "gridOperator": "Amprion",
+    "status": "candidate",
+    "estimatedPowerMw": 73.2,
+    "estimatedEnergyMwh": 146.4
+  },
+  {
+    "id": "DE-P010",
+    "name": "Sachsen BESS Site 10",
+    "countryIso2": "DE",
+    "region": "Sachsen",
+    "centroid": {
+      "lat": 53.34145,
+      "lng": 9.0408
+    },
+    "areaHa": 2.88,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 55.33,
+      "land": 70.6,
+      "regulatory": 67.67,
+      "market": 49.4,
+      "environmental": 7.0,
+      "overall": 54.47
+    },
+    "nearestSubstationKm": 9.3,
+    "substationVoltageKv": 380,
+    "gridOperator": "Amprion",
+    "status": "candidate",
+    "estimatedPowerMw": 23.0,
+    "estimatedEnergyMwh": 92.0
+  },
+  {
+    "id": "DE-P011",
+    "name": "Bayern BESS Site 11",
+    "countryIso2": "DE",
+    "region": "Bayern",
+    "centroid": {
+      "lat": 49.05648,
+      "lng": 7.41422
+    },
+    "areaHa": 2.2,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 47.01,
+      "land": 43.5,
+      "regulatory": 62.87,
+      "market": 53.14,
+      "environmental": 15.0,
+      "overall": 48.46
+    },
+    "nearestSubstationKm": 10.11,
+    "substationVoltageKv": 150,
+    "gridOperator": "TransnetBW",
+    "status": "candidate",
+    "estimatedPowerMw": 17.6,
+    "estimatedEnergyMwh": 35.2
+  },
+  {
+    "id": "DE-P012",
+    "name": "Nordrhein-Westfalen BESS Site 12",
+    "countryIso2": "DE",
+    "region": "Nordrhein-Westfalen",
+    "centroid": {
+      "lat": 48.40555,
+      "lng": 13.47472
+    },
+    "areaHa": 6.12,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 33.91,
+      "land": 86.5,
+      "regulatory": 67.67,
+      "market": 47.94,
+      "environmental": 55.0,
+      "overall": 55.94
+    },
+    "nearestSubstationKm": 11.81,
+    "substationVoltageKv": 220,
+    "gridOperator": "Amprion",
+    "status": "candidate",
+    "estimatedPowerMw": 30.2,
+    "estimatedEnergyMwh": 60.4
+  },
+  {
+    "id": "NL-P001",
+    "name": "Noord-Holland BESS Site 1",
+    "countryIso2": "NL",
+    "region": "Noord-Holland",
+    "centroid": {
+      "lat": 53.44972,
+      "lng": 6.8215
+    },
+    "areaHa": 11.53,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 62.1,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 47.91,
+      "environmental": 25.0,
+      "overall": 59.31
+    },
+    "nearestSubstationKm": 2.38,
+    "substationVoltageKv": 380,
+    "gridOperator": "Stedin",
+    "status": "candidate",
+    "estimatedPowerMw": 50.2,
+    "estimatedEnergyMwh": 200.8
+  },
+  {
+    "id": "NL-P002",
+    "name": "Zuid-Holland BESS Site 2",
+    "countryIso2": "NL",
+    "region": "Zuid-Holland",
+    "centroid": {
+      "lat": 53.06452,
+      "lng": 4.925
+    },
+    "areaHa": 11.11,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 57.52,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 48.21,
+      "environmental": 5.0,
+      "overall": 56.24
+    },
+    "nearestSubstationKm": 3.73,
+    "substationVoltageKv": 150,
+    "gridOperator": "Enexis",
+    "status": "candidate",
+    "estimatedPowerMw": 88.9,
+    "estimatedEnergyMwh": 355.6
+  },
+  {
+    "id": "NL-P003",
+    "name": "Groningen BESS Site 3",
+    "countryIso2": "NL",
+    "region": "Groningen",
+    "centroid": {
+      "lat": 52.87641,
+      "lng": 5.53097
+    },
+    "areaHa": 7.63,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 37.79,
+      "land": 60.0,
+      "regulatory": 65.64,
+      "market": 48.78,
+      "environmental": 0.0,
+      "overall": 46.85
+    },
+    "nearestSubstationKm": 5.63,
+    "substationVoltageKv": 50,
+    "gridOperator": "Stedin",
+    "status": "candidate",
+    "estimatedPowerMw": 61.0,
+    "estimatedEnergyMwh": 244.0
+  },
+  {
+    "id": "NL-P004",
+    "name": "Noord-Brabant BESS Site 4",
+    "countryIso2": "NL",
+    "region": "Noord-Brabant",
+    "centroid": {
+      "lat": 52.06186,
+      "lng": 6.64847
+    },
+    "areaHa": 2.24,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 20.09,
+      "land": 47.3,
+      "regulatory": 68.04,
+      "market": 47.85,
+      "environmental": 37.0,
+      "overall": 44.79
+    },
+    "nearestSubstationKm": 17.12,
+    "substationVoltageKv": 150,
+    "gridOperator": "Stedin",
+    "status": "rejected",
+    "estimatedPowerMw": 17.9,
+    "estimatedEnergyMwh": 71.6
+  },
+  {
+    "id": "NL-P005",
+    "name": "Flevoland BESS Site 5",
+    "countryIso2": "NL",
+    "region": "Flevoland",
+    "centroid": {
+      "lat": 52.28215,
+      "lng": 6.90861
+    },
+    "areaHa": 4.92,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 51.16,
+      "land": 81.4,
+      "regulatory": 70.44,
+      "market": 47.83,
+      "environmental": 45.0,
+      "overall": 59.27
+    },
+    "nearestSubstationKm": 1.34,
+    "substationVoltageKv": 150,
+    "gridOperator": "Enexis",
+    "status": "candidate",
+    "estimatedPowerMw": 39.4,
+    "estimatedEnergyMwh": 157.6
+  },
+  {
+    "id": "NL-P006",
+    "name": "Noord-Holland BESS Site 6",
+    "countryIso2": "NL",
+    "region": "Noord-Holland",
+    "centroid": {
+      "lat": 51.09247,
+      "lng": 4.95445
+    },
+    "areaHa": 6.28,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 51.84,
+      "land": 68.0,
+      "regulatory": 68.04,
+      "market": 51.88,
+      "environmental": 5.0,
+      "overall": 53.64
+    },
+    "nearestSubstationKm": 3.19,
+    "substationVoltageKv": 50,
+    "gridOperator": "Enexis",
+    "status": "candidate",
+    "estimatedPowerMw": 50.2,
+    "estimatedEnergyMwh": 100.4
+  },
+  {
+    "id": "NL-P007",
+    "name": "Zuid-Holland BESS Site 7",
+    "countryIso2": "NL",
+    "region": "Zuid-Holland",
+    "centroid": {
+      "lat": 53.51585,
+      "lng": 7.01108
+    },
+    "areaHa": 10.6,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 55.96,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 50.02,
+      "environmental": 25.0,
+      "overall": 58.3
+    },
+    "nearestSubstationKm": 2.59,
+    "substationVoltageKv": 110,
+    "gridOperator": "Stedin",
+    "status": "candidate",
+    "estimatedPowerMw": 84.8,
+    "estimatedEnergyMwh": 339.2
+  },
+  {
+    "id": "NL-P008",
+    "name": "Groningen BESS Site 8",
+    "countryIso2": "NL",
+    "region": "Groningen",
+    "centroid": {
+      "lat": 52.23196,
+      "lng": 5.00773
+    },
+    "areaHa": 2.28,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 39.12,
+      "land": 39.6,
+      "regulatory": 65.64,
+      "market": 50.79,
+      "environmental": 45.0,
+      "overall": 49.13
+    },
+    "nearestSubstationKm": 15.12,
+    "substationVoltageKv": 220,
+    "gridOperator": "Enexis",
+    "status": "candidate",
+    "estimatedPowerMw": 18.2,
+    "estimatedEnergyMwh": 72.8
+  },
+  {
+    "id": "NL-P009",
+    "name": "Noord-Brabant BESS Site 9",
+    "countryIso2": "NL",
+    "region": "Noord-Brabant",
+    "centroid": {
+      "lat": 52.04681,
+      "lng": 4.92411
+    },
+    "areaHa": 6.68,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 36.62,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 48.74,
+      "environmental": 37.0,
+      "overall": 54.35
+    },
+    "nearestSubstationKm": 16.15,
+    "substationVoltageKv": 110,
+    "gridOperator": "TenneT NL",
+    "status": "candidate",
+    "estimatedPowerMw": 53.4,
+    "estimatedEnergyMwh": 213.6
+  },
+  {
+    "id": "NL-P010",
+    "name": "Flevoland BESS Site 10",
+    "countryIso2": "NL",
+    "region": "Flevoland",
+    "centroid": {
+      "lat": 53.42219,
+      "lng": 4.99784
+    },
+    "areaHa": 8.23,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 62.41,
+      "land": 60.0,
+      "regulatory": 65.64,
+      "market": 48.07,
+      "environmental": 0.0,
+      "overall": 52.83
+    },
+    "nearestSubstationKm": 4.38,
+    "substationVoltageKv": 380,
+    "gridOperator": "Liander",
+    "status": "candidate",
+    "estimatedPowerMw": 65.8,
+    "estimatedEnergyMwh": 263.2
+  },
+  {
+    "id": "NL-P011",
+    "name": "Noord-Holland BESS Site 11",
+    "countryIso2": "NL",
+    "region": "Noord-Holland",
+    "centroid": {
+      "lat": 53.38469,
+      "lng": 6.43065
+    },
+    "areaHa": 11.93,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 48.15,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 51.64,
+      "environmental": 25.0,
+      "overall": 56.76
+    },
+    "nearestSubstationKm": 6.16,
+    "substationVoltageKv": 220,
+    "gridOperator": "TenneT NL",
+    "status": "candidate",
+    "estimatedPowerMw": 73.8,
+    "estimatedEnergyMwh": 295.2
+  },
+  {
+    "id": "NL-P012",
+    "name": "Zuid-Holland BESS Site 12",
+    "countryIso2": "NL",
+    "region": "Zuid-Holland",
+    "centroid": {
+      "lat": 50.98004,
+      "lng": 5.04388
+    },
+    "areaHa": 9.68,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 64.62,
+      "land": 68.0,
+      "regulatory": 68.04,
+      "market": 51.58,
+      "environmental": 45.0,
+      "overall": 60.76
+    },
+    "nearestSubstationKm": 5.18,
+    "substationVoltageKv": 380,
+    "gridOperator": "Stedin",
+    "status": "candidate",
+    "estimatedPowerMw": 77.4,
+    "estimatedEnergyMwh": 309.6
+  },
+  {
+    "id": "BE-P001",
+    "name": "Antwerpen BESS Site 1",
+    "countryIso2": "BE",
+    "region": "Antwerpen",
+    "centroid": {
+      "lat": 50.57119,
+      "lng": 5.37511
+    },
+    "areaHa": 7.22,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 57.35,
+      "land": 61.5,
+      "regulatory": 68.58,
+      "market": 49.48,
+      "environmental": 30.0,
+      "overall": 55.49
+    },
+    "nearestSubstationKm": 2.78,
+    "substationVoltageKv": 110,
+    "gridOperator": "Fluvius",
+    "status": "candidate",
+    "estimatedPowerMw": 57.8,
+    "estimatedEnergyMwh": 115.6
+  },
+  {
+    "id": "BE-P002",
+    "name": "Oost-Vlaanderen BESS Site 2",
+    "countryIso2": "BE",
+    "region": "Oost-Vlaanderen",
+    "centroid": {
+      "lat": 51.23686,
+      "lng": 4.90177
+    },
+    "areaHa": 5.72,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 54.03,
+      "land": 83.5,
+      "regulatory": 73.38,
+      "market": 46.84,
+      "environmental": 10.0,
+      "overall": 56.9
+    },
+    "nearestSubstationKm": 8.8,
+    "substationVoltageKv": 220,
+    "gridOperator": "Fluvius",
+    "status": "candidate",
+    "estimatedPowerMw": 45.8,
+    "estimatedEnergyMwh": 183.2
+  },
+  {
+    "id": "BE-P003",
+    "name": "Hainaut BESS Site 3",
+    "countryIso2": "BE",
+    "region": "Hainaut",
+    "centroid": {
+      "lat": 50.67761,
+      "lng": 5.0409
+    },
+    "areaHa": 2.01,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 57.45,
+      "land": 47.07,
+      "regulatory": 70.98,
+      "market": 51.8,
+      "environmental": 30.0,
+      "overall": 54.73
+    },
+    "nearestSubstationKm": 1.5,
+    "substationVoltageKv": 150,
+    "gridOperator": "Fluvius",
+    "status": "candidate",
+    "estimatedPowerMw": 16.1,
+    "estimatedEnergyMwh": 32.2
+  },
+  {
+    "id": "BE-P004",
+    "name": "Liège BESS Site 4",
+    "countryIso2": "BE",
+    "region": "Liège",
+    "centroid": {
+      "lat": 51.26267,
+      "lng": 3.1389
+    },
+    "areaHa": 9.54,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 43.52,
+      "land": 83.5,
+      "regulatory": 73.38,
+      "market": 48.39,
+      "environmental": 50.0,
+      "overall": 58.66
+    },
+    "nearestSubstationKm": 7.79,
+    "substationVoltageKv": 50,
+    "gridOperator": "ORES",
+    "status": "candidate",
+    "estimatedPowerMw": 71.5,
+    "estimatedEnergyMwh": 143.0
+  },
+  {
+    "id": "BE-P005",
+    "name": "Limburg BESS Site 5",
+    "countryIso2": "BE",
+    "region": "Limburg",
+    "centroid": {
+      "lat": 49.76748,
+      "lng": 3.0769
+    },
+    "areaHa": 6.61,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 31.73,
+      "land": 83.5,
+      "regulatory": 73.38,
+      "market": 50.71,
+      "environmental": 0.0,
+      "overall": 51.29
+    },
+    "nearestSubstationKm": 11.86,
+    "substationVoltageKv": 50,
+    "gridOperator": "Elia",
+    "status": "candidate",
+    "estimatedPowerMw": 24.8,
+    "estimatedEnergyMwh": 99.2
+  },
+  {
+    "id": "BE-P006",
+    "name": "Antwerpen BESS Site 6",
+    "countryIso2": "BE",
+    "region": "Antwerpen",
+    "centroid": {
+      "lat": 50.00171,
+      "lng": 6.38358
+    },
+    "areaHa": 11.74,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 70.28,
+      "land": 61.5,
+      "regulatory": 68.58,
+      "market": 52.23,
+      "environmental": 50.0,
+      "overall": 61.41
+    },
+    "nearestSubstationKm": 7.83,
+    "substationVoltageKv": 380,
+    "gridOperator": "ORES",
+    "status": "screening",
+    "estimatedPowerMw": 93.9,
+    "estimatedEnergyMwh": 187.8
+  },
+  {
+    "id": "BE-P007",
+    "name": "Oost-Vlaanderen BESS Site 7",
+    "countryIso2": "BE",
+    "region": "Oost-Vlaanderen",
+    "centroid": {
+      "lat": 50.67171,
+      "lng": 3.82868
+    },
+    "areaHa": 8.77,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 77.91,
+      "land": 69.5,
+      "regulatory": 70.98,
+      "market": 51.56,
+      "environmental": 50.0,
+      "overall": 65.15
+    },
+    "nearestSubstationKm": 6.02,
+    "substationVoltageKv": 380,
+    "gridOperator": "Elia",
+    "status": "candidate",
+    "estimatedPowerMw": 70.2,
+    "estimatedEnergyMwh": 280.8
+  },
+  {
+    "id": "BE-P008",
+    "name": "Hainaut BESS Site 8",
+    "countryIso2": "BE",
+    "region": "Hainaut",
+    "centroid": {
+      "lat": 50.65527,
+      "lng": 2.91118
+    },
+    "areaHa": 2.02,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 48.53,
+      "land": 61.15,
+      "regulatory": 73.38,
+      "market": 48.4,
+      "environmental": 42.0,
+      "overall": 55.76
+    },
+    "nearestSubstationKm": 11.72,
+    "substationVoltageKv": 50,
+    "gridOperator": "Fluvius",
+    "status": "candidate",
+    "estimatedPowerMw": 16.2,
+    "estimatedEnergyMwh": 32.4
+  },
+  {
+    "id": "BE-P009",
+    "name": "Liège BESS Site 9",
+    "countryIso2": "BE",
+    "region": "Liège",
+    "centroid": {
+      "lat": 51.48289,
+      "lng": 2.69802
+    },
+    "areaHa": 10.7,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 69.91,
+      "land": 61.5,
+      "regulatory": 68.58,
+      "market": 51.36,
+      "environmental": 22.0,
+      "overall": 58.3
+    },
+    "nearestSubstationKm": 1.64,
+    "substationVoltageKv": 380,
+    "gridOperator": "Elia",
+    "status": "candidate",
+    "estimatedPowerMw": 27.8,
+    "estimatedEnergyMwh": 111.2
+  },
+  {
+    "id": "BE-P010",
+    "name": "Limburg BESS Site 10",
+    "countryIso2": "BE",
+    "region": "Limburg",
+    "centroid": {
+      "lat": 51.31984,
+      "lng": 2.9395
+    },
+    "areaHa": 8.25,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 34.71,
+      "land": 69.5,
+      "regulatory": 70.98,
+      "market": 48.71,
+      "environmental": 0.0,
+      "overall": 48.63
+    },
+    "nearestSubstationKm": 17.56,
+    "substationVoltageKv": 150,
+    "gridOperator": "Fluvius",
+    "status": "candidate",
+    "estimatedPowerMw": 66.0,
+    "estimatedEnergyMwh": 132.0
+  },
+  {
+    "id": "BE-P011",
+    "name": "Antwerpen BESS Site 11",
+    "countryIso2": "BE",
+    "region": "Antwerpen",
+    "centroid": {
+      "lat": 50.45172,
+      "lng": 4.80328
+    },
+    "areaHa": 7.48,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 46.06,
+      "land": 83.5,
+      "regulatory": 73.38,
+      "market": 50.08,
+      "environmental": 50.0,
+      "overall": 59.71
+    },
+    "nearestSubstationKm": 16.59,
+    "substationVoltageKv": 380,
+    "gridOperator": "Fluvius",
+    "status": "candidate",
+    "estimatedPowerMw": 50.9,
+    "estimatedEnergyMwh": 101.8
+  },
+  {
+    "id": "BE-P012",
+    "name": "Oost-Vlaanderen BESS Site 12",
+    "countryIso2": "BE",
+    "region": "Oost-Vlaanderen",
+    "centroid": {
+      "lat": 50.28081,
+      "lng": 5.90468
+    },
+    "areaHa": 11.59,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 64.95,
+      "land": 69.5,
+      "regulatory": 70.98,
+      "market": 48.98,
+      "environmental": 2.0,
+      "overall": 56.46
+    },
+    "nearestSubstationKm": 2.51,
+    "substationVoltageKv": 220,
+    "gridOperator": "ORES",
+    "status": "candidate",
+    "estimatedPowerMw": 90.4,
+    "estimatedEnergyMwh": 361.6
+  },
+  {
+    "id": "AT-P001",
+    "name": "Niederösterreich BESS Site 1",
+    "countryIso2": "AT",
+    "region": "Niederösterreich",
+    "centroid": {
+      "lat": 48.47538,
+      "lng": 14.62001
+    },
+    "areaHa": 4.35,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 48.3,
+      "land": 80.12,
+      "regulatory": 77.37,
+      "market": 41.49,
+      "environmental": 40.0,
+      "overall": 57.69
+    },
+    "nearestSubstationKm": 14.76,
+    "substationVoltageKv": 220,
+    "gridOperator": "APG",
+    "status": "candidate",
+    "estimatedPowerMw": 34.8,
+    "estimatedEnergyMwh": 139.2
+  },
+  {
+    "id": "AT-P002",
+    "name": "Steiermark BESS Site 2",
+    "countryIso2": "AT",
+    "region": "Steiermark",
+    "centroid": {
+      "lat": 49.01288,
+      "lng": 14.82112
+    },
+    "areaHa": 9.96,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 75.66,
+      "land": 63.0,
+      "regulatory": 72.57,
+      "market": 41.46,
+      "environmental": 0.0,
+      "overall": 56.35
+    },
+    "nearestSubstationKm": 6.65,
+    "substationVoltageKv": 380,
+    "gridOperator": "Netz Niederösterreich",
+    "status": "candidate",
+    "estimatedPowerMw": 79.7,
+    "estimatedEnergyMwh": 159.4
+  },
+  {
+    "id": "AT-P003",
+    "name": "Oberösterreich BESS Site 3",
+    "countryIso2": "AT",
+    "region": "Oberösterreich",
+    "centroid": {
+      "lat": 48.16881,
+      "lng": 10.33199
+    },
+    "areaHa": 7.86,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 34.38,
+      "land": 71.0,
+      "regulatory": 74.97,
+      "market": 42.15,
+      "environmental": 20.0,
+      "overall": 50.21
+    },
+    "nearestSubstationKm": 10.02,
+    "substationVoltageKv": 50,
+    "gridOperator": "APG",
+    "status": "candidate",
+    "estimatedPowerMw": 19.2,
+    "estimatedEnergyMwh": 76.8
+  },
+  {
+    "id": "AT-P004",
+    "name": "Burgenland BESS Site 4",
+    "countryIso2": "AT",
+    "region": "Burgenland",
+    "centroid": {
+      "lat": 47.37007,
+      "lng": 14.55397
+    },
+    "areaHa": 5.95,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 27.7,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 39.47,
+      "environmental": 0.0,
+      "overall": 48.77
+    },
+    "nearestSubstationKm": 14.06,
+    "substationVoltageKv": 50,
+    "gridOperator": "Netz Niederösterreich",
+    "status": "candidate",
+    "estimatedPowerMw": 23.0,
+    "estimatedEnergyMwh": 46.0
+  },
+  {
+    "id": "AT-P005",
+    "name": "Kärnten BESS Site 5",
+    "countryIso2": "AT",
+    "region": "Kärnten",
+    "centroid": {
+      "lat": 47.86686,
+      "lng": 11.62767
+    },
+    "areaHa": 10.5,
+    "landUse": "brownfield",
+    "scores": {
+      "grid": 55.84,
+      "land": 81.0,
+      "regulatory": 76.77,
+      "market": 37.98,
+      "environmental": 32.0,
+      "overall": 57.83
+    },
+    "nearestSubstationKm": 0.87,
+    "substationVoltageKv": 50,
+    "gridOperator": "Energienetze Steiermark",
+    "status": "candidate",
+    "estimatedPowerMw": 73.6,
+    "estimatedEnergyMwh": 294.4
+  },
+  {
+    "id": "AT-P006",
+    "name": "Niederösterreich BESS Site 6",
+    "countryIso2": "AT",
+    "region": "Niederösterreich",
+    "centroid": {
+      "lat": 48.41892,
+      "lng": 9.64602
+    },
+    "areaHa": 3.83,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 47.05,
+      "land": 76.22,
+      "regulatory": 77.37,
+      "market": 38.88,
+      "environmental": 40.0,
+      "overall": 56.14
+    },
+    "nearestSubstationKm": 10.62,
+    "substationVoltageKv": 220,
+    "gridOperator": "Energienetze Steiermark",
+    "status": "candidate",
+    "estimatedPowerMw": 30.6,
+    "estimatedEnergyMwh": 122.4
+  },
+  {
+    "id": "AT-P007",
+    "name": "Steiermark BESS Site 7",
+    "countryIso2": "AT",
+    "region": "Steiermark",
+    "centroid": {
+      "lat": 48.94682,
+      "lng": 10.01881
+    },
+    "areaHa": 8.43,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 54.3,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 38.25,
+      "environmental": 40.0,
+      "overall": 59.11
+    },
+    "nearestSubstationKm": 14.86,
+    "substationVoltageKv": 220,
+    "gridOperator": "Energienetze Steiermark",
+    "status": "candidate",
+    "estimatedPowerMw": 67.4,
+    "estimatedEnergyMwh": 134.8
+  },
+  {
+    "id": "AT-P008",
+    "name": "Oberösterreich BESS Site 8",
+    "countryIso2": "AT",
+    "region": "Oberösterreich",
+    "centroid": {
+      "lat": 47.204,
+      "lng": 14.28503
+    },
+    "areaHa": 2.93,
+    "landUse": "agricultural",
+    "scores": {
+      "grid": 65.0,
+      "land": 47.48,
+      "regulatory": 72.57,
+      "market": 42.93,
+      "environmental": 40.0,
+      "overall": 55.73
+    },
+    "nearestSubstationKm": 0.56,
+    "substationVoltageKv": 50,
+    "gridOperator": "APG",
+    "status": "candidate",
+    "estimatedPowerMw": 23.4,
+    "estimatedEnergyMwh": 93.6
+  },
+  {
+    "id": "AT-P009",
+    "name": "Burgenland BESS Site 9",
+    "countryIso2": "AT",
+    "region": "Burgenland",
+    "centroid": {
+      "lat": 48.74169,
+      "lng": 10.10267
+    },
+    "areaHa": 8.45,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 38.76,
+      "land": 71.0,
+      "regulatory": 74.97,
+      "market": 42.54,
+      "environmental": 40.0,
+      "overall": 53.4
+    },
+    "nearestSubstationKm": 14.59,
+    "substationVoltageKv": 150,
+    "gridOperator": "Energienetze Steiermark",
+    "status": "candidate",
+    "estimatedPowerMw": 67.6,
+    "estimatedEnergyMwh": 135.2
+  },
+  {
+    "id": "AT-P010",
+    "name": "Kärnten BESS Site 10",
+    "countryIso2": "AT",
+    "region": "Kärnten",
+    "centroid": {
+      "lat": 47.65842,
+      "lng": 10.75353
+    },
+    "areaHa": 11.0,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 55.25,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 39.15,
+      "environmental": 40.0,
+      "overall": 59.57
+    },
+    "nearestSubstationKm": 8.43,
+    "substationVoltageKv": 50,
+    "gridOperator": "Netz Niederösterreich",
+    "status": "candidate",
+    "estimatedPowerMw": 88.0,
+    "estimatedEnergyMwh": 176.0
+  },
+  {
+    "id": "AT-P011",
+    "name": "Niederösterreich BESS Site 11",
+    "countryIso2": "AT",
+    "region": "Niederösterreich",
+    "centroid": {
+      "lat": 46.46066,
+      "lng": 11.15431
+    },
+    "areaHa": 7.52,
+    "landUse": "mixed",
+    "scores": {
+      "grid": 66.98,
+      "land": 71.0,
+      "regulatory": 74.97,
+      "market": 37.75,
+      "environmental": 0.0,
+      "overall": 55.26
+    },
+    "nearestSubstationKm": 1.99,
+    "substationVoltageKv": 110,
+    "gridOperator": "Netz Niederösterreich",
+    "status": "candidate",
+    "estimatedPowerMw": 60.2,
+    "estimatedEnergyMwh": 120.4
+  },
+  {
+    "id": "AT-P012",
+    "name": "Steiermark BESS Site 12",
+    "countryIso2": "AT",
+    "region": "Steiermark",
+    "centroid": {
+      "lat": 47.4535,
+      "lng": 13.53653
+    },
+    "areaHa": 8.4,
+    "landUse": "industrial",
+    "scores": {
+      "grid": 48.79,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 42.62,
+      "environmental": 32.0,
+      "overall": 58.03
+    },
+    "nearestSubstationKm": 6.99,
+    "substationVoltageKv": 110,
+    "gridOperator": "APG",
+    "status": "candidate",
+    "estimatedPowerMw": 67.2,
+    "estimatedEnergyMwh": 268.8
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "DE-PRJ001",
+    "name": "Bayern Storage Project 1",
+    "countryIso2": "DE",
+    "parcelId": "DE-P001",
+    "stage": "screening",
+    "powerMw": 79.8,
+    "energyMwh": 319.2,
+    "durationHours": 4.0,
+    "targetCod": "2026-10-01",
+    "owner": "Germany Storage Partners",
+    "scores": {
+      "grid": 69.96,
+      "land": 82.5,
+      "regulatory": 67.07,
+      "market": 52.11,
+      "environmental": 55.0,
+      "overall": 65.19
+    },
+    "centroid": {
+      "lat": 50.14436,
+      "lng": 11.98651
+    }
+  },
+  {
+    "id": "DE-PRJ002",
+    "name": "Brandenburg Storage Project 2",
+    "countryIso2": "DE",
+    "parcelId": "DE-P008",
+    "stage": "permitting",
+    "powerMw": 54.9,
+    "energyMwh": 109.8,
+    "durationHours": 2.0,
+    "targetCod": "2028-03-01",
+    "owner": "Germany Storage Partners",
+    "scores": {
+      "grid": 53.89,
+      "land": 72.5,
+      "regulatory": 65.27,
+      "market": 47.37,
+      "environmental": 55.0,
+      "overall": 57.89
+    },
+    "centroid": {
+      "lat": 47.88979,
+      "lng": 14.83685
+    }
+  },
+  {
+    "id": "DE-PRJ003",
+    "name": "Nordrhein-Westfalen Storage Project 3",
+    "countryIso2": "DE",
+    "parcelId": "DE-P012",
+    "stage": "operational",
+    "powerMw": 30.2,
+    "energyMwh": 60.4,
+    "durationHours": 2.0,
+    "targetCod": "2026-09-01",
+    "owner": "Germany Storage Partners",
+    "scores": {
+      "grid": 33.91,
+      "land": 86.5,
+      "regulatory": 67.67,
+      "market": 47.94,
+      "environmental": 55.0,
+      "overall": 55.94
+    },
+    "centroid": {
+      "lat": 48.40555,
+      "lng": 13.47472
+    }
+  },
+  {
+    "id": "DE-PRJ004",
+    "name": "Brandenburg Storage Project 4",
+    "countryIso2": "DE",
+    "parcelId": "DE-P003",
+    "stage": "screening",
+    "powerMw": 83.1,
+    "energyMwh": 166.2,
+    "durationHours": 2.0,
+    "targetCod": "2028-10-01",
+    "owner": "Germany Storage Partners",
+    "scores": {
+      "grid": 26.93,
+      "land": 86.5,
+      "regulatory": 67.67,
+      "market": 52.9,
+      "environmental": 47.0,
+      "overall": 54.63
+    },
+    "centroid": {
+      "lat": 53.77773,
+      "lng": 5.95798
+    }
+  },
+  {
+    "id": "DE-PRJ005",
+    "name": "Sachsen Storage Project 5",
+    "countryIso2": "DE",
+    "parcelId": "DE-P010",
+    "stage": "development",
+    "powerMw": 23.0,
+    "energyMwh": 92.0,
+    "durationHours": 4.0,
+    "targetCod": "2026-09-01",
+    "owner": "Germany Storage Partners",
+    "scores": {
+      "grid": 55.33,
+      "land": 70.6,
+      "regulatory": 67.67,
+      "market": 49.4,
+      "environmental": 7.0,
+      "overall": 54.47
+    },
+    "centroid": {
+      "lat": 53.34145,
+      "lng": 9.0408
+    }
+  },
+  {
+    "id": "NL-PRJ001",
+    "name": "Zuid-Holland Storage Project 1",
+    "countryIso2": "NL",
+    "parcelId": "NL-P012",
+    "stage": "permitting",
+    "powerMw": 77.4,
+    "energyMwh": 309.6,
+    "durationHours": 4.0,
+    "targetCod": "2029-09-01",
+    "owner": "Netherlands Storage Partners",
+    "scores": {
+      "grid": 64.62,
+      "land": 68.0,
+      "regulatory": 68.04,
+      "market": 51.58,
+      "environmental": 45.0,
+      "overall": 60.76
+    },
+    "centroid": {
+      "lat": 50.98004,
+      "lng": 5.04388
+    }
+  },
+  {
+    "id": "NL-PRJ002",
+    "name": "Noord-Holland Storage Project 2",
+    "countryIso2": "NL",
+    "parcelId": "NL-P001",
+    "stage": "development",
+    "powerMw": 50.2,
+    "energyMwh": 200.8,
+    "durationHours": 4.0,
+    "targetCod": "2026-12-01",
+    "owner": "Netherlands Storage Partners",
+    "scores": {
+      "grid": 62.1,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 47.91,
+      "environmental": 25.0,
+      "overall": 59.31
+    },
+    "centroid": {
+      "lat": 53.44972,
+      "lng": 6.8215
+    }
+  },
+  {
+    "id": "NL-PRJ003",
+    "name": "Flevoland Storage Project 3",
+    "countryIso2": "NL",
+    "parcelId": "NL-P005",
+    "stage": "screening",
+    "powerMw": 39.4,
+    "energyMwh": 157.6,
+    "durationHours": 4.0,
+    "targetCod": "2028-06-01",
+    "owner": "Netherlands Storage Partners",
+    "scores": {
+      "grid": 51.16,
+      "land": 81.4,
+      "regulatory": 70.44,
+      "market": 47.83,
+      "environmental": 45.0,
+      "overall": 59.27
+    },
+    "centroid": {
+      "lat": 52.28215,
+      "lng": 6.90861
+    }
+  },
+  {
+    "id": "NL-PRJ004",
+    "name": "Zuid-Holland Storage Project 4",
+    "countryIso2": "NL",
+    "parcelId": "NL-P007",
+    "stage": "development",
+    "powerMw": 84.8,
+    "energyMwh": 339.2,
+    "durationHours": 4.0,
+    "targetCod": "2027-06-01",
+    "owner": "Netherlands Storage Partners",
+    "scores": {
+      "grid": 55.96,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 50.02,
+      "environmental": 25.0,
+      "overall": 58.3
+    },
+    "centroid": {
+      "lat": 53.51585,
+      "lng": 7.01108
+    }
+  },
+  {
+    "id": "NL-PRJ005",
+    "name": "Noord-Holland Storage Project 5",
+    "countryIso2": "NL",
+    "parcelId": "NL-P011",
+    "stage": "construction",
+    "powerMw": 73.8,
+    "energyMwh": 295.2,
+    "durationHours": 4.0,
+    "targetCod": "2029-04-01",
+    "owner": "Netherlands Storage Partners",
+    "scores": {
+      "grid": 48.15,
+      "land": 78.0,
+      "regulatory": 69.84,
+      "market": 51.64,
+      "environmental": 25.0,
+      "overall": 56.76
+    },
+    "centroid": {
+      "lat": 53.38469,
+      "lng": 6.43065
+    }
+  },
+  {
+    "id": "BE-PRJ001",
+    "name": "Oost-Vlaanderen Storage Project 1",
+    "countryIso2": "BE",
+    "parcelId": "BE-P007",
+    "stage": "permitting",
+    "powerMw": 70.2,
+    "energyMwh": 280.8,
+    "durationHours": 4.0,
+    "targetCod": "2028-11-01",
+    "owner": "Belgium Storage Partners",
+    "scores": {
+      "grid": 77.91,
+      "land": 69.5,
+      "regulatory": 70.98,
+      "market": 51.56,
+      "environmental": 50.0,
+      "overall": 65.15
+    },
+    "centroid": {
+      "lat": 50.67171,
+      "lng": 3.82868
+    }
+  },
+  {
+    "id": "BE-PRJ002",
+    "name": "Antwerpen Storage Project 2",
+    "countryIso2": "BE",
+    "parcelId": "BE-P006",
+    "stage": "screening",
+    "powerMw": 93.9,
+    "energyMwh": 187.8,
+    "durationHours": 2.0,
+    "targetCod": "2027-05-01",
+    "owner": "Belgium Storage Partners",
+    "scores": {
+      "grid": 70.28,
+      "land": 61.5,
+      "regulatory": 68.58,
+      "market": 52.23,
+      "environmental": 50.0,
+      "overall": 61.41
+    },
+    "centroid": {
+      "lat": 50.00171,
+      "lng": 6.38358
+    }
+  },
+  {
+    "id": "BE-PRJ003",
+    "name": "Antwerpen Storage Project 3",
+    "countryIso2": "BE",
+    "parcelId": "BE-P011",
+    "stage": "prospect",
+    "powerMw": 50.9,
+    "energyMwh": 101.8,
+    "durationHours": 2.0,
+    "targetCod": "2026-02-01",
+    "owner": "Belgium Storage Partners",
+    "scores": {
+      "grid": 46.06,
+      "land": 83.5,
+      "regulatory": 73.38,
+      "market": 50.08,
+      "environmental": 50.0,
+      "overall": 59.71
+    },
+    "centroid": {
+      "lat": 50.45172,
+      "lng": 4.80328
+    }
+  },
+  {
+    "id": "BE-PRJ004",
+    "name": "Liège Storage Project 4",
+    "countryIso2": "BE",
+    "parcelId": "BE-P004",
+    "stage": "prospect",
+    "powerMw": 71.5,
+    "energyMwh": 143.0,
+    "durationHours": 2.0,
+    "targetCod": "2026-12-01",
+    "owner": "Belgium Storage Partners",
+    "scores": {
+      "grid": 43.52,
+      "land": 83.5,
+      "regulatory": 73.38,
+      "market": 48.39,
+      "environmental": 50.0,
+      "overall": 58.66
+    },
+    "centroid": {
+      "lat": 51.26267,
+      "lng": 3.1389
+    }
+  },
+  {
+    "id": "BE-PRJ005",
+    "name": "Liège Storage Project 5",
+    "countryIso2": "BE",
+    "parcelId": "BE-P009",
+    "stage": "development",
+    "powerMw": 27.8,
+    "energyMwh": 111.2,
+    "durationHours": 4.0,
+    "targetCod": "2026-03-01",
+    "owner": "Belgium Storage Partners",
+    "scores": {
+      "grid": 69.91,
+      "land": 61.5,
+      "regulatory": 68.58,
+      "market": 51.36,
+      "environmental": 22.0,
+      "overall": 58.3
+    },
+    "centroid": {
+      "lat": 51.48289,
+      "lng": 2.69802
+    }
+  },
+  {
+    "id": "AT-PRJ001",
+    "name": "Kärnten Storage Project 1",
+    "countryIso2": "AT",
+    "parcelId": "AT-P010",
+    "stage": "construction",
+    "powerMw": 88.0,
+    "energyMwh": 176.0,
+    "durationHours": 2.0,
+    "targetCod": "2027-11-01",
+    "owner": "Austria Storage Partners",
+    "scores": {
+      "grid": 55.25,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 39.15,
+      "environmental": 40.0,
+      "overall": 59.57
+    },
+    "centroid": {
+      "lat": 47.65842,
+      "lng": 10.75353
+    }
+  },
+  {
+    "id": "AT-PRJ002",
+    "name": "Steiermark Storage Project 2",
+    "countryIso2": "AT",
+    "parcelId": "AT-P007",
+    "stage": "screening",
+    "powerMw": 67.4,
+    "energyMwh": 134.8,
+    "durationHours": 2.0,
+    "targetCod": "2026-02-01",
+    "owner": "Austria Storage Partners",
+    "scores": {
+      "grid": 54.3,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 38.25,
+      "environmental": 40.0,
+      "overall": 59.11
+    },
+    "centroid": {
+      "lat": 48.94682,
+      "lng": 10.01881
+    }
+  },
+  {
+    "id": "AT-PRJ003",
+    "name": "Steiermark Storage Project 3",
+    "countryIso2": "AT",
+    "parcelId": "AT-P012",
+    "stage": "operational",
+    "powerMw": 67.2,
+    "energyMwh": 268.8,
+    "durationHours": 4.0,
+    "targetCod": "2029-08-01",
+    "owner": "Austria Storage Partners",
+    "scores": {
+      "grid": 48.79,
+      "land": 85.0,
+      "regulatory": 77.37,
+      "market": 42.62,
+      "environmental": 32.0,
+      "overall": 58.03
+    },
+    "centroid": {
+      "lat": 47.4535,
+      "lng": 13.53653
+    }
+  },
+  {
+    "id": "AT-PRJ004",
+    "name": "Kärnten Storage Project 4",
+    "countryIso2": "AT",
+    "parcelId": "AT-P005",
+    "stage": "screening",
+    "powerMw": 73.6,
+    "energyMwh": 294.4,
+    "durationHours": 4.0,
+    "targetCod": "2026-11-01",
+    "owner": "Austria Storage Partners",
+    "scores": {
+      "grid": 55.84,
+      "land": 81.0,
+      "regulatory": 76.77,
+      "market": 37.98,
+      "environmental": 32.0,
+      "overall": 57.83
+    },
+    "centroid": {
+      "lat": 47.86686,
+      "lng": 11.62767
+    }
+  },
+  {
+    "id": "AT-PRJ005",
+    "name": "Niederösterreich Storage Project 5",
+    "countryIso2": "AT",
+    "parcelId": "AT-P001",
+    "stage": "operational",
+    "powerMw": 34.8,
+    "energyMwh": 139.2,
+    "durationHours": 4.0,
+    "targetCod": "2029-11-01",
+    "owner": "Austria Storage Partners",
+    "scores": {
+      "grid": 48.3,
+      "land": 80.12,
+      "regulatory": 77.37,
+      "market": 41.49,
+      "environmental": 40.0,
+      "overall": 57.69
+    },
+    "centroid": {
+      "lat": 48.47538,
+      "lng": 14.62001
+    }
+  }
+]

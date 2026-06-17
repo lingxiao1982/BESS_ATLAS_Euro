@@ -1,0 +1,39 @@
+{
+  "scoring": [
+    {
+      "averageDailySpreadEurMwh": 120,
+      "negativePriceHours": 200,
+      "highPriceHours": 150,
+      "volatilityIndex": 70,
+      "nearestSubstationDistanceKm": 2,
+      "possibleVoltageKv": 220,
+      "areaM2": 42000,
+      "landUse": "industrial",
+      "environmentalRestriction": false,
+      "communitySentimentIndex": 0.2,
+      "permittingMonths": 12
+    },
+    {
+      "averageDailySpreadEurMwh": 95
+    }
+  ],
+  "revenue": [
+    {
+      "country_code": "DE",
+      "power_mw": 50,
+      "capacity_mwh": 100,
+      "capex_eur_mwh": 350000,
+      "grid_connection_cost_eur": 5000000,
+      "opex_eur_mw_year": 25000,
+      "round_trip_efficiency": 0.86,
+      "annual_degradation": 0.025,
+      "operating_years": 15,
+      "debt_ratio": 0.7,
+      "interest_rate": 0.055,
+      "loan_tenor_years": 12,
+      "merchant_revenue_eur_mw_year": 85000,
+      "tolling_revenue_eur_mw_year": 0,
+      "discount_rate": 0.08
+    }
+  ]
+}

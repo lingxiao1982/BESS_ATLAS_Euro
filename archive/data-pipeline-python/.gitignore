@@ -1,0 +1,11 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# 注意：output/ 为交付的 mock 数据，故意纳入版本控制，未忽略。

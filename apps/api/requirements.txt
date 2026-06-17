@@ -1,0 +1,26 @@
+# BESSAtlas Europe — FastAPI 后端依赖
+fastapi>=0.110
+uvicorn[standard]>=0.27
+sqlalchemy>=2.0
+pydantic>=2.6
+pydantic-settings>=2.1
+python-dateutil>=2.8
+pandas>=2.1
+PyJWT>=2.8
+alembic>=1.13
+geoalchemy2>=0.14
+shapely>=2.0
+
+# 报告导出（report-generator 包亦依赖 reportlab/python-docx）
+reportlab>=4.0
+python-docx>=1.1
+
+# PostgreSQL（Docker / 生产）
+psycopg[binary]>=3.1
+
+# 本地 report-generator 包（editable）
+-e ../../packages/report-generator
+
+# 测试
+pytest>=7.4
+httpx>=0.26

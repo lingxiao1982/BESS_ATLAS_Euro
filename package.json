@@ -1,0 +1,21 @@
+{
+  "name": "bessatlas-europe",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/web",
+    "lint": "npm run lint --workspace=apps/web",
+    "build:shared-types": "npm run build --workspace=packages/shared-types",
+    "build:data": "npm run build --workspace=packages/data-pipeline",
+    "test:data": "npm run test --workspace=packages/data-pipeline",
+    "generate:mock": "npm run generate:mock --workspace=packages/data-pipeline",
+    "build:scoring": "npm run build --workspace=packages/scoring-engine",
+    "test:scoring": "npm run test --workspace=packages/scoring-engine",
+    "build:revenue": "npm run build --workspace=packages/revenue-engine",
+    "test:revenue": "npm run test --workspace=packages/revenue-engine"
+  }
+}

@@ -1,0 +1,68 @@
+# BESSAtlas Europe — 本地开发编排
+# 所有权：Claude Code（AGENT_TASKS §3 / §7）。
+# 服务：PostgreSQL+PostGIS、数据库迁移(一次性)、FastAPI 后端。
+# 前端 apps/web 由 Cursor 维护，按需另行添加 web 服务。
+#
+# 用法：
+#   cp .env.example .env   # 按需修改
+#   docker compose up -d db
+#   docker compose run --rm migrate
+#   docker compose up -d api
+#   # 健康检查：curl http://localhost:8000/api/health
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: bessatlas-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-bessatlas}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bessatlas}
+      POSTGRES_DB: ${POSTGRES_DB:-bessatlas}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./database/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-bessatlas} -d ${POSTGRES_DB:-bessatlas}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # 一次性迁移任务（PostGIS schema）。生产/集成环境以此为唯一 schema 来源。
+  migrate:
+    image: python:3.12-slim
+    container_name: bessatlas-migrate
+    working_dir: /work/database
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-bessatlas}:${POSTGRES_PASSWORD:-bessatlas}@db:5432/${POSTGRES_DB:-bessatlas}
+    volumes:
+      - ./database:/work/database:ro
+    command: >
+      sh -c "pip install -q -r requirements.txt &&
+             alembic upgrade head"
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    container_name: bessatlas-api
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-bessatlas}:${POSTGRES_PASSWORD:-bessatlas}@db:5432/${POSTGRES_DB:-bessatlas}
+      AUTH_DEV_MODE: ${AUTH_DEV_MODE:-true}
+      SUPABASE_JWT_SECRET: ${SUPABASE_JWT_SECRET:-dev-insecure-secret-change-me-min-32-bytes-长度}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+      AUTO_SEED: ${AUTO_SEED:-true}
+    ports:
+      - "${API_PORT:-8000}:8000"
+
+volumes:
+  db_data:

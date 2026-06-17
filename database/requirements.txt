@@ -1,0 +1,4 @@
+# database/ 迁移工具依赖（独立于 apps/api 运行）
+alembic>=1.13
+SQLAlchemy>=2.0
+psycopg[binary]>=3.1

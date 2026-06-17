@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "DE",
+    "name": "Germany",
+    "region": "Western Europe",
+    "opportunityScore": 54.26,
+    "installedBessMw": 1800.0,
+    "pipelineBessMw": 12000.0,
+    "avgGridCongestion": "high",
+    "marketMechanisms": [
+      "FCR",
+      "aFRR",
+      "mFRR",
+      "wholesale_arbitrage"
+    ],
+    "centroid": {
+      "lat": 51.1657,
+      "lng": 10.4515
+    },
+    "bbox": [
+      5.87,
+      47.27,
+      15.04,
+      55.06
+    ]
+  },
+  {
+    "iso2": "NL",
+    "name": "Netherlands",
+    "region": "Western Europe",
+    "opportunityScore": 54.35,
+    "installedBessMw": 330.0,
+    "pipelineBessMw": 6000.0,
+    "avgGridCongestion": "high",
+    "marketMechanisms": [
+      "FCR",
+      "aFRR",
+      "wholesale_arbitrage"
+    ],
+    "centroid": {
+      "lat": 52.1326,
+      "lng": 5.2913
+    },
+    "bbox": [
+      3.36,
+      50.75,
+      7.23,
+      53.55
+    ]
+  },
+  {
+    "iso2": "BE",
+    "name": "Belgium",
+    "region": "Western Europe",
+    "opportunityScore": 56.87,
+    "installedBessMw": 900.0,
+    "pipelineBessMw": 3000.0,
+    "avgGridCongestion": "medium",
+    "marketMechanisms": [
+      "FCR",
+      "aFRR",
+      "capacity_market",
+      "wholesale_arbitrage"
+    ],
+    "centroid": {
+      "lat": 50.5039,
+      "lng": 4.4699
+    },
+    "bbox": [
+      2.51,
+      49.5,
+      6.41,
+      51.5
+    ]
+  },
+  {
+    "iso2": "AT",
+    "name": "Austria",
+    "region": "Western Europe",
+    "opportunityScore": 55.67,
+    "installedBessMw": 200.0,
+    "pipelineBessMw": 1500.0,
+    "avgGridCongestion": "medium",
+    "marketMechanisms": [
+      "FCR",
+      "aFRR",
+      "wholesale_arbitrage"
+    ],
+    "centroid": {
+      "lat": 47.5162,
+      "lng": 14.5501
+    },
+    "bbox": [
+      9.53,
+      46.37,
+      17.16,
+      49.02
+    ]
+  }
+]

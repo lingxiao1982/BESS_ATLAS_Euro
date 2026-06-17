@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-06-17T02:41:37.418042+00:00",
+  "period": {
+    "start": "2025-06-17T00:00:00+00:00",
+    "end": "2026-06-17T00:00:00+00:00"
+  },
+  "countries": [
+    "DE",
+    "NL",
+    "BE",
+    "AT"
+  ],
+  "price_sources": {
+    "DE": "synthetic",
+    "NL": "synthetic",
+    "BE": "synthetic",
+    "AT": "synthetic"
+  },
+  "files": {
+    "prices_dayahead": {
+      "csv": "output\\tabular\\prices_dayahead.csv",
+      "parquet": "output\\tabular\\prices_dayahead.parquet"
+    },
+    "price_daily_metrics": {
+      "csv": "output\\tabular\\price_daily_metrics.csv",
+      "parquet": "output\\tabular\\price_daily_metrics.parquet"
+    },
+    "price_monthly_metrics": {
+      "csv": "output\\tabular\\price_monthly_metrics.csv",
+      "parquet": "output\\tabular\\price_monthly_metrics.parquet"
+    },
+    "zone_metrics_summary": {
+      "csv": "output\\tabular\\zone_metrics_summary.csv",
+      "parquet": "output\\tabular\\zone_metrics_summary.parquet"
+    },
+    "bess_revenue_model": {
+      "csv": "output\\tabular\\bess_revenue_model.csv",
+      "parquet": "output\\tabular\\bess_revenue_model.parquet"
+    },
+    "countries": {
+      "csv": "output\\tabular\\countries.csv",
+      "parquet": "output\\tabular\\countries.parquet"
+    },
+    "parcels": {
+      "csv": "output\\tabular\\parcels.csv",
+      "parquet": "output\\tabular\\parcels.parquet"
+    },
+    "projects": {
+      "csv": "output\\tabular\\projects.csv",
+      "parquet": "output\\tabular\\projects.parquet"
+    },
+    "countries_json": "output\\api\\countries.json",
+    "parcels_json": "output\\api\\parcels.json",
+    "projects_json": "output\\api\\projects.json"
+  },
+  "summary": {
+    "parcels": 48,
+    "projects": 20,
+    "price_rows": 35040,
+    "zone_market_scores": {
+      "DE": 50.23,
+      "NL": 49.53,
+      "BE": 49.72,
+      "AT": 40.3
+    }
+  }
+}

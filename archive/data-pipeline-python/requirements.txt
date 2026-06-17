@@ -1,0 +1,9 @@
+# BESSAtlas Europe — 数据管道与评分模型依赖
+# 运行时核心依赖
+pandas>=2.1
+numpy>=1.26
+requests>=2.31
+pyarrow>=14.0      # 写入 Parquet 所需
+
+# 开发 / 测试依赖
+pytest>=7.4
